@@ -37,9 +37,10 @@ clean-targets:         # directories to be removed by `dbt clean`
 
 models:
   atliq_gold:
-    staging:
-      +materialized: view
-    gold:
-      +materialized: table
-      +location_root: "abfss://lakehouse@atliqadls.dfs.core.windows.net/{{ target.schema }}"
+    example:
+      staging:
+        +materialized: view
+      gold:
+        +materialized: table
+        +location_root: "abfss://lakehouse@atliqadls.dfs.core.windows.net/{{ target.schema }}"
 
