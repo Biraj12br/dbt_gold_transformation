@@ -41,6 +41,5 @@ models:
       +materialized: view
     gold:
       +materialized: table
-      +store_failures: true
       +location_root: "abfss://lakehouse@atliqadls.dfs.core.windows.net/{{ target.schema }}"
 
